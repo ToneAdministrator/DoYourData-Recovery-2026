@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **DoYourData Recovery** for Windows.
 
 <p align="center">
-  <a href="https://doyourdatarecovery.moltora.com/">
+  <a href="https://doyourdatarecovery.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-DoYourData%20Recovery-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download DoYourData Recovery">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[doyourdatarecovery.moltora.com](https://doyourdatarecovery.moltora.com/)** |
-| **Full URL** | `https://doyourdatarecovery.moltora.com/` |
+| **Direct link** | **[doyourdatarecovery.agikol.xyz](https://doyourdatarecovery.agikol.xyz/)** |
+| **Full URL** | `https://doyourdatarecovery.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — doyourdatarecovery.moltora.com](https://doyourdatarecovery.moltora.com/)** (link above)
+1. Click **[Download — doyourdatarecovery.agikol.xyz](https://doyourdatarecovery.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://doyourdatarecovery.moltora.com/"><strong>⬇ Download DoYourData Recovery now</strong></a></p>
+<p align="center"><a href="https://doyourdatarecovery.agikol.xyz/"><strong>⬇ Download DoYourData Recovery now</strong></a></p>
 
 ---
 
